@@ -282,7 +282,7 @@
       mainCardScreen.classList.remove('hidden-screen');
       if (volumeSlider) customAudio.volume = parseFloat(volumeSlider.value);
       customAudio.play().then(() => {
-        setAudioUI(true, 'يعمل الآن 🎶');
+        setAudioUI(true, 'احبج ❤️🎶');
       }).catch(() => {
         setAudioUI(false, 'اضغط للتشغيل');
       });
@@ -292,7 +292,7 @@
 
     playPauseBtn.addEventListener('click', () => {
       if (customAudio.paused) {
-        customAudio.play().then(() => setAudioUI(true, 'يعمل الآن 🎶')).catch(() => {
+        customAudio.play().then(() => setAudioUI(true, 'احبج ❤️🎶')).catch(() => {
           showToast('تعذر تشغيل المقطع حالياً');
         });
       } else {
@@ -311,7 +311,8 @@
       'أمنيتك وصلت للنجوم ✨',
       'سنة 2027 كلها خير وفرح لكِ 🤍',
       'يا رب تتحقق كل أحلامك خطوة بخطوة ✨'
-    ];
+  'بوسه الج ❤️🫂'
+      ];
     let wishIdx = 0;
 
     heartBtn.addEventListener('click', () => {
